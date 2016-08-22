@@ -1,13 +1,11 @@
 Ce projet sera développé sous eclipse.
 
-Pré-requis :
+Pré-requis : Python3
 
 
-1. installation de django
-
+1. installation de [django](https://docs.djangoproject.com/fr/1.10/topics/install/)
 
 2. installation d'[eclipse](https://eclipse.org/downloads/)
-
 
 3. configuration d'eclipse pour développement django
 
