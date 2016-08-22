@@ -7,9 +7,7 @@ Pré-requis : Python3
 
 2. installation d'[eclipse](https://eclipse.org/downloads/)
 
-3. configuration d'eclipse pour développement django
-
-Pour développer en python sous eclipse, il faut installer le plugin [PyDev](https://marketplace.eclipse.org/content/pydev-python-ide-eclipse): 
+3. configuration d'eclipse pour développement django : pour développer en python sous eclipse, il faut installer le plugin [PyDev](https://marketplace.eclipse.org/content/pydev-python-ide-eclipse): 
 
 4. configuration de git sous eclipse
 
