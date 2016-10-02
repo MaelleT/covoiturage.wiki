@@ -3,7 +3,7 @@ Ce projet sera développé sous eclipse.
 Pré-requis : Python3
 
 
-1. installation de [django](https://docs.djangoproject.com/fr/1.10/topics/install/)
+1. installation de [django](https://docs.djangoproject.com/fr/1.10/topics/install/) - [Sous Windows](https://docs.djangoproject.com/fr/1.10/howto/windows/)
 
 2. installation d'[eclipse](https://eclipse.org/downloads/)
 
