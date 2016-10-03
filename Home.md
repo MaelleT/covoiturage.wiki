@@ -16,4 +16,4 @@ Votre travail consiste à satisfaire des objectifs associés aux commit en :
 Parmi les commentaires, des mises en **application** vous sont demandées : ce travail est tout aussi important. Il va vous permettre de vous familiariser davantage avec django.
 Pour ces mises en application, le code ne vous est pas fourni. 
 
-
+Documentation officielle DJANGO : https://docs.djangoproject.com/fr/1.10/
