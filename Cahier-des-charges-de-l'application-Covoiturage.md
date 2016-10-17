@@ -3,7 +3,7 @@ L’entreprise pratique des horaires flexibles qui permettent aux employés de g
 L’entreprise souhaite mettre en place un service de co-voiturage ouvert à ses seuls employés. 
 
 Une société de service est chargée de développer une application conforme au cahier des charges. 
-_Développeur stagiaire au sien de cette société, vous êtes en charge du développement d'une application web dont voici un extrait du cahier des charges_.
+_Développeur stagiaire au sein de cette société, vous êtes en charge du développement d'une application web dont voici un extrait du cahier des charges_.
 
 **Cahier des charges : objectifs**
 
